@@ -1,0 +1,42 @@
+{
+  "report_id": "fc9f9879",
+  "title": "report1",
+  "generated_at": "2026-03-29T13:15:16.546015",
+  "generated_by": "Well Suitability Model v2.0",
+  "total_sites": 1,
+  "sites": [
+    {
+      "id": "42770d37-d25e-4dde-a8ce-868ae3743c42",
+      "location": "Tattampatti, Pudukkottai taluk, Tamil Nadu, India",
+      "coordinates": {
+        "lat": 10.448649305897874,
+        "lon": 78.83789062500001
+      },
+      "assessed_at": "2026-03-29T13:14:30.641333",
+      "classification": {
+        "dry_label": "Successful",
+        "p_success": 0.9096,
+        "water_quality": "Marginal",
+        "risk_score": 4
+      },
+      "key_inputs": {
+        "swl_m": 2.5,
+        "rainfall_mm": 347.7,
+        "elevation_m": 440.0,
+        "ec_us_cm": 700.0,
+        "fluoride_mg_l": 1.0
+      },
+      "recommendations": {
+        "drill_depth_m": 162.2,
+        "discharge_lps": 0.03
+      },
+      "notes": ""
+    }
+  ],
+  "summary": {
+    "successful": 1,
+    "dry": 0,
+    "success_rate": 100.0,
+    "avg_risk_score": 4.0
+  }
+}
